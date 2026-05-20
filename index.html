@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- FONT Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <!--  FONT Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- ICON -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- STYLE -->
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="left">
+        <a href="/">Henry Le</a>
+      </div>
+
+      <div class="right">
+        <a href="http://github.com" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github"></i>
+          <span>Github</span>
+        </a>
+
+        <a href="http://linkedin.com" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-linkedin"></i>
+          <span>Linkedin</span>
+        </a>
+
+        <a
+          href="mailto:Henryle185@gmail.com:"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa-solid fa-envelope"></i>
+          <span>Email</span>
+        </a>
+      </div>
+    </nav>
+    <main>
+      <!-- SECTION 1: Hero -->
+      <section class="hero-section">
+        <div class="text">
+          <h2>Hi, I'm Henry</h2>
+          <p>
+            I'm a Computer Science student, passnionate about building creative
+            projects and learning new technologies. this page is about my
+            journey, my experiences, and the projects I've worked on. It's a
+            place where you can learn more about me, my skills, and what I enjoy
+            in life.
+          </p>
+          <div class="links">
+            <a href="#skills">
+              <i class="fa-solid fa-code"></i>
+              <span>Skills</span>
+            </a>
+            <a href="#testimony">
+              <i class="fa-solid fa-pen"></i>
+              <span>Testimony</span>
+            </a>
+            <a href="#contact">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Contract</span>
+            </a>
+          </div>
+        </div>
+        <div class="head">
+          <img src="images/1.jpg" alt="Henry Le" />
+        </div>
+      </section>
+      <!-- SECTION 2: Skills -->
+      <section id="skills" class="skills-section">
+        <h2>Skills</h2>
+        <div class="text">
+          These are the technologies I’ve been learning and using to create
+          projects, improve my coding skills, and grow as a developer.
+        </div>
+        <div class="cells">
+          <div class="cell">
+            <img src="images/html-logo.webp" alt="HTML Logo" />
+            <span>HTML</span>
+          </div>
+          <div class="cell">
+            <img src="images/css-logo.webp" alt="CSS Logo" />
+            <span>CSS</span>
+          </div>
+          <div class="cell">
+            <img src="images/icons8-python-96.png" alt="Python Logo" />
+            <span>Python</span>
+          </div>
+          <div class="cell">
+            <img src="images/icons8-c++-96.png" alt="C++ Logo" />
+            <span>C++</span>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION 3: Quote -->
+      <section id="Quote" class="quote-section">
+        <h2>My Favorite Quote</h2>
+        <div class="group">
+          <div class="person-details">
+            <img src="images/hieu.webp" alt="Hieuthuhai" />
+            <p>Hieuthuhai</p>
+          </div>
+          <div class="text">
+            "You have to believe in yourself. Because if you don't believe in
+            yourself, no one else will either."
+          </div>
+        </div>
+      </section>
+      <!-- SECTION 4: Contact -->
+      <section id="contact" class="contact-section">
+        <h2>Contact</h2>
+        <div class="group">
+          <div class="text">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo
+            quae debitis optio, aperiam illum officia commodi, aut nesciunt hic,
+            alias facere repellat eligendi laudantium suscipit excepturi sed
+            omnis vel adipisci?
+          </div>
+          <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" />
+            <label for="name">Email</label>
+            <input type="text" id="email" />
+            <label for="name">Message</label>
+            <textarea name="message" cols="30" rows="10"></textarea>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
